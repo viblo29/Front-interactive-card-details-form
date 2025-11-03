@@ -1,0 +1,36 @@
+.card-front{
+    background-image: url(../../public/card-front.svg);
+    width: 447px;
+    height: 245px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 32px;
+    padding-left: 32px;
+    padding-bottom: 26.5;
+    padding-top: 28px;
+}
+
+.cardNumber {
+    font-size: 28px;
+}
+.card-exp_date{
+    display: flex;
+    
+}
+
+.exp_date-container{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.exp_date{
+    width: 80px;
+    height: 45px;
+    border-radius: 8px;
+    border: black solid 1px;
+}
+
+
+
